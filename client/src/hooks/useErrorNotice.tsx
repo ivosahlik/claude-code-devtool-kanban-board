@@ -92,7 +92,7 @@ function NoticeItem({
       ref={ref}
       className="pointer-events-auto flex items-start gap-2 rounded-lg border border-destructive bg-destructive p-3 text-sm text-destructive-foreground shadow-lg"
     >
-      <p className="flex-1 break-words">{notice.message}</p>
+      <p className="min-w-0 flex-1 break-words">{notice.message}</p>
       <button
         type="button"
         onClick={dismiss}
